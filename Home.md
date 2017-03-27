@@ -7,3 +7,7 @@
 - Input
   - [recieved-input-adb](recieved-input-adb)
 
+### HelloSign
+- Input
+  - [recieved-input-hs](recieved-input-hs)
+

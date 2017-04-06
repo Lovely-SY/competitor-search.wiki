@@ -1,7 +1,7 @@
 ### Docusign
-- Input
-  - [how-to-setup-input](how-to-setup-input)
-  - [recieved-input](recieved-input)
+- Field
+  - [setup-field](setup-field)
+  - [recieved-field](recieved-field)
 
 ### Adobesign
 - Input

@@ -5,7 +5,7 @@
 
 ### Adobesign
 - Input
-  - [setup-input-adb][setup-input-adb]
+  - [setup-input-adb](setup-input-adb)
   - [recieved-input-adb](recieved-input-adb)
 
 ### HelloSign

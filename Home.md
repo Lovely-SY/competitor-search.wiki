@@ -4,19 +4,19 @@
   - [recieved-field](recieved-field)
 
 ### Adobesign
-- Input
-  - [setup-input-adb](setup-input-adb)
-  - [recieved-input-adb](recieved-input-adb)
+- Field
+  - [setup-field-adb](setup-field-adb)
+  - [recieved-field-adb](recieved-field-adb)
 
 ### HelloSign
-- Input
-  - [setup-input-hs](setup-input-hs)
-  - [recieved-input-hs](recieved-input-hs)
+- Field
+  - [setup-field-hs](setup-field-hs)
+  - [recieved-field-hs](recieved-field-hs)
 
 ### RightSignature
-- Input
-  - [setup-input-rs](setup-input-rs)
-  - [recieved-input-rs](recieved-input-rs)
+- Field
+  - [setup-field-rs](setup-field-rs)
+  - [recieved-field-rs](recieved-field-rs)
 
 ### Pandadoc
 - Input
